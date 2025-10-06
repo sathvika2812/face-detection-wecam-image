@@ -1,0 +1,5 @@
+gradio
+opencv-python
+mtcnn
+numpy
+tensorflow-cpu==2.13.0
